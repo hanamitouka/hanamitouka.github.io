@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>干员颜值大赏 · 明日方舟选美</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-view="intro">
+  <div class="bg-layer" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-glow g1"></div>
+    <div class="bg-glow g2"></div>
+    <div class="bg-glow g3"></div>
+    <div class="bg-scan"></div>
+  </div>
+
+  <div id="app">
+    <header id="topbar" class="topbar" hidden>
+      <button class="brand" id="btn-brand" title="返回首页">
+        <span class="brand-mark">RI</span>
+        <span class="brand-text"><b>OPERATOR BEAUTY CONTEST</b><small>RHODES ISLAND</small></span>
+      </button>
+      <div class="top-status">
+        <span id="top-stage">海选</span>
+        <span class="top-divider">/</span>
+        <span id="top-progress">0 / 0</span>
+      </div>
+      <div class="top-tools">
+        <button id="btn-sound" class="icon-btn" title="音效开关">SOUND ON</button>
+        <button id="btn-restart" class="icon-btn danger" title="重新开始">RESTART</button>
+      </div>
+    </header>
+
+    <main id="stage">
+      <section id="screen-intro" class="screen"></section>
+      <section id="screen-audition" class="screen" hidden></section>
+      <section id="screen-summary" class="screen" hidden></section>
+      <section id="screen-match" class="screen" hidden></section>
+      <section id="screen-draw" class="screen" hidden></section>
+      <section id="screen-result" class="screen" hidden></section>
+    </main>
+
+    <footer id="global-foot" class="global-foot">
+      <span>头像素材：PRTS Wiki · CC BY-NC-SA 4.0</span>
+      <span class="foot-sep">/</span>
+      <span>非商业同人作品 · 与鹰角网络无关</span>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="confetti" class="confetti" aria-hidden="true"></div>
+
+  <script src="js/operators.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
